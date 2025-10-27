@@ -1,0 +1,20 @@
+[
+{
+"id": 1,
+"descricao": "Estudar Python para o checkpoint",
+"data_venc": "2025-11-01",
+"status": "em andamento"
+},
+{
+"id": 2,
+"descricao": "Enviar projeto TODO List para avaliação",
+"data_venc": "2025-11-02",
+"status": "pendente"
+},
+{
+"id": 3,
+"descricao": "Fazer backup dos arquivos",
+"data_venc": "2025-11-03",
+"status": "concluída"
+}
+]
